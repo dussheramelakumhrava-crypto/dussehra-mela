@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>दशहरा मेला</title>
+  <style>
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:#0f172a; color:#e5e7eb; }
+    header { background: linear-gradient(135deg,#b91c1c,#f59e0b); padding:24px; text-align:center; }
+    header h1 { margin:0; font-size:2rem; }
+    header p { margin:8px 0 0; }
+    nav { display:flex; gap:16px; justify-content:center; background:#020617; padding:10px; }
+    nav a { color:#e5e7eb; text-decoration:none; font-weight:600; }
+    nav a:hover { text-decoration:underline; }
+    .container { max-width:1100px; margin:auto; padding:24px; }
+    .card { background:#020617; border-radius:16px; padding:20px; margin-bottom:16px; box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:16px; }
+    footer { text-align:center; padding:20px; background:#020617; color:#9ca3af; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:999px; background:#f59e0b; color:#020617; text-decoration:none; font-weight:700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>दशहरा मेला</h1>
+    <p>असत्य पर सत्य की विजय का प्रतीक</p>
+  </header>
+
+  <nav>
+    <a href="#about">परिचय</a>
+    <a href="#events">कार्यक्रम</a>
+    <a href="#vibhuti">विभूतियाँ</a>
+    <a href="#adarsh">आदर्श</a>
+    <a href="#devsthal">देव स्थल</a>
+    <a href="#mahamantri">महामंत्री</a>
+    <a href="#contact">संपर्क</a>
+  </nav>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>परिचय</h2>
+      <p>हमारे दशहरा मेले में आपका हार्दिक स्वागत है। यहाँ सांस्कृतिक कार्यक्रम, झूले, खान-पान और पारंपरिक उत्सव का आनंद लें।</p>
+    </section>
+
+    <section id="events" class="card">
+      <h2>मुख्य कार्यक्रम</h2>
+      <div class="grid">
+        <div class="card"><h3>रामलीला</h3><p>प्रतिदिन सायं 7 बजे</p></div>
+        <div class="card"><h3>रावण दहन</h3><p>विजयादशमी की संध्या</p></div>
+        <div class="card"><h3>सांस्कृतिक नृत्य</h3><p>स्थानीय कलाकार</p></div>
+      </div>
+    </section>
+
+    <section id="vibhuti" class="card">
+      <h2>हमारी विभूतियाँ</h2>
+      <p>हमारी समिति एवं समाज की वे विभूतियाँ जिन्होंने सेवा, संस्कार और संस्कृति के संरक्षण में महत्वपूर्ण योगदान दिया है।</p>
+      <div class="grid">
+        <div class="card"><h3>आदरणीय नाम</h3><p>समाजसेवी</p></div>
+        <div class="card"><h3>आदरणीय नाम</h3><p>संस्कृति संरक्षक</p></div>
+        <div class="card"><h3>आदरणीय नाम</h3><p>मार्गदर्शक</p></div>
+      </div>
+    </section>
+
+    <section id="adarsh" class="card">
+      <h2>हमारे आदर्श</h2>
+      <p>सत्य, धर्म, सेवा और एकता – इन्हीं मूल्यों को जीवन में उतारने वाले हमारे आदर्श व्यक्तित्व।</p>
+      <ul>
+        <li>मर्यादा पुरुषोत्तम श्रीराम</li>
+        <li>भारत माता</li>
+        <li>त्याग, तपस्या और सेवा की परंपरा</li>
+      </ul>
+    </section>
+
+    <section id="devsthal" class="card">
+      <h2>हमारे देव स्थल</h2>
+      <p>क्षेत्र के पावन देव स्थल जहाँ श्रद्धालु आस्था और विश्वास के साथ दर्शन करते हैं।</p>
+      <div class="grid">
+        <div class="card"><h3>प्रमुख मंदिर</h3><p>संक्षिप्त विवरण</p></div>
+        <div class="card"><h3>प्राचीन देव स्थल</h3><p>संक्षिप्त विवरण</p></div>
+      </div>
+    </section>
+
+    <section id="mahamantri" class="card">
+      <h2>महामंत्री</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>श्री ________</h3>
+          <p>महामंत्री, दशहरा मेला समिति</p>
+          <p>सेवा, समर्पण और संगठन के प्रतीक</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>संपर्क</h2>
+      <p>आयोजन समिति: दशहरा मेला</p>
+      <a class="btn" href="tel:+910000000000">कॉल करें</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 दशहरा मेला | सभी अधिकार सुरक्षित
+  </footer>
+</body>
+</html>
